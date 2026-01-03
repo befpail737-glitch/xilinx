@@ -1,0 +1,96 @@
+做一个“Xilinx代理”核心关键词的网站，
+绑定网站域名是 xilinx.elec-distributor.com
+框架html+css。在cloudflare pages部署。要求：
+1. SEO与基础设置
+网站做百度及Google SEO优化，URL要求结构明晰，要求静态URL。要求有面包屑导航。用于SEO的网站地图（Sitemap.xml）。
+优化所有页面的Meta标签。
+所有图片都添加 alt 属性，描述图片内容，必须包含核心关键词。
+Title (标题): Xilinx Distributor_Authorized AMD Xilinx Partner_Li Tong (力通)
+Description (描述): Li Tong is an authorized distributor of AMD Xilinx, supplying the full range of FPGAs (Spartan, Artix, Kintex, Virtex), SoCs (Zynq), and ACAPs (Versal). We provide original parts, technical support, and competitive pricing. Contact us for Xilinx solutions.
+Keywords (关键词): xilinx distributor, xilinx fpga, amd xilinx partner (3-5个最核心的即可)
+关键词策略：
+核心关键词： xilinx distributor, xilinx代理商, amd xilinx authorized distributor
+次核心/长尾关键词 (Geo): xilinx distributor USA, xilinx distributor India, xilinx distributor Germany, xilinx distributor Japan, xilinx distributor China, xilinx distributor Vietnam.
+产品 + 核心词： Xilinx FPGA distributor, Zynq SoC distributor, Virtex UltraScale supplier, Spartan-7 price.
+资质 + 核心词： Authorized Xilinx Distributor, Xilinx Independent Distributor.
+问题型长尾词： Where to buy Xilinx FPGA, Xilinx Spartan-7 datasheet, Xilinx Vivado license cost, Xilinx lead time status.
+关键词布局 (Keyword Mapping):
+首页： 集中优化核心关键词 xilinx distributor, amd xilinx partner。
+产品列表页： 优化 FPGA Series + Distributor (例如：Spartan-7 Distributor)。
+产品详情页： 优化具体产品型号 + price/stock (例如：XC7Z020-1CLG400C price)。
+解决方案页： 优化 Industry + FPGA Solutions (例如：Data Center FPGA Solutions)。
+技术文章/博客： 优化长尾问题型关键词 (例如：How to configure Artix-7 transceiver)。
+2. 首页要求
+更专业、内容更丰富、SEO优化更强的首页。包含：
+英雄横幅 (Hero Banner): 突出“AMD Xilinx 自适应计算全球合作伙伴”，背景使用具有FPGA逻辑阵列感的科技图。
+核心优势 (Why Choose Us): 强调：原厂渠道追溯、BOM配单能力、FAE技术支持（Vivado/Vitis协助）、全球库存调配。
+核心产品领域 (Core Product Areas): 按类别展示：Cost-Optimized FPGAs (Spartan/Artix), High-Performance FPGAs (Kintex/Virtex), SoCs (Zynq-7000/UltraScale+), ACAPs (Versal)。
+解决方案与应用领域 (Solutions & Applications): 针对目标行业：5G Communications, Data Center, Industrial Vision, Automotive (ADAS), Aerospace。
+最新动态 (Latest News): 展示 Xilinx 供应连动态、AMD 新收购动态或产品发布。
+最终行动号召 (Final CTA): “Upload BOM” 或 “Contact Sales”。
+3. 产品中心 (Product Center)
+分类列表展示： 核心分类包括 Spartan Series (Cost-effective), Artix Series (Transceiver optimized), Kintex Series (High performance), Virtex Series (Ultra high-end), Zynq SoC (Arm+FPGA), Versal ACAP。每个分类提供详尽介绍、关键参数（Logic Cells, DSP Slices, Transceiver Speed）、典型型号、优势对比。
+型号表格： 每个分类下细分型号表格。列包括：Part Number (型号), Logic Cells (逻辑单元), Block RAM, DSP Slices, Transceivers, I/O Pins, Package。每一列都是筛选项。
+Schema.org： 使用 JSON-LD 格式的 Product Schema 标记。
+描述性内容 (H1下方)： 200-300字原创描述。例如介绍“Zynq UltraScale+ MPSoC”的异构计算优势，融入关键词“Xilinx SoC Distributor”。
+“选型指南”入口： 链接到技术文章——《Spartan-7 vs Artix-7: Which FPGA is right for your project?》。
+代理商点评/应用解读： FAE 撰写的关于该系列在具体场景（如机器视觉或边缘计算）中的应用潜力。
+FAQ模块： 针对该系列的问题，如“What is the power consumption estimation for Artix-7?”。
+多样化 CTA： “Download Datasheet”, “Request Vivado License Info”, “Get Quote”.
+4. 技术支持 (Technical Support)
+建立分类： FPGA Design, Embedded Software (PetaLinux/Yocto), High-Speed Serial, AI/ML (Vitis AI).
+引入标签 (Tags): Vivado, Vitis, MicroBlaze, AXI4, SerDes, DDR4.
+上下文链接： 提到 XC7K325T 时链接到产品页；提到 High-Level Synthesis (HLS) 时链接到相关教程。
+相关文章模块： 自动推荐。
+作者简介： 建立 FAE 个人页面，展示其在 FPGA 开发领域的经验（如 PCIe 接口设计专家）。
+5. 解决方案 (Solutions)
+独立的 URL 结构： .../solutions/industrial-iot
+发布5个方案：
+Industrial Motor Control (基于 Zynq-7000 的多轴电机控制)
+Automotive ADAS (基于 Zynq UltraScale+ 的传感器融合)
+Data Center Acceleration (基于 Alveo/Virtex 的 SmartNIC)
+Medical Imaging (超声波波束合成 FPGA 方案)
+5G O-RAN Radio Unit (基于 RFSoC 的射频解决方案)
+结构化内容： 方案框图 (Block Diagram)、核心优势 (低延时/高吞吐)、BOM List。
+BOM List 内链： 方案中用到的 FPGA 型号链接到详情页，配套的电源管理芯片 (PMIC) 或存储器也应提及。
+6. 新闻中心 (News)
+区分“Corporate News”和“Market Insights”。
+Market Insights： 撰写关于 FPGA 全球缺货情况分析、AMD Xilinx roadmap 解读。
+Schema.org： 对文章使用 NewsArticle 标记。
+7. 内容深度要求
+详情页（新闻、解决方案、技术支持）文字不少于 800 字。
+体现专业性：讨论 LUTs (查找表), Flip-Flops (触发器), Routing resources (布线资源) 等专业术语。
+解决实际问题：例如“如何解决 FPGA 时序收敛失败的问题”。
+8. 页面结构与 CTA
+现代化模块布局，SEO 友好标题 (H1-H3)。
+在所有页面底部加入“Distributor CTA”：引导用户咨询库存和价格。
+侧边栏推荐相关技术文档 (如 UG474, UG901 等官方文档指引)。
+9. 关于我们 & 联系我们
+关于我们： 介绍公司作为 FPGA 独立分销商的历史，质量检测实验室（验真伪能力），以及过往服务的大型客户案例。
+联系我们： 现代化网格布局。
+联系方式 (侧边栏)： WhatsApp: +86 15013702378, WeChat: +86 18612518271。
+10. 强化内部链接
+技术文章提到具体 FPGA 系列时，必须链接到该系列的产品列表页。
+解决方案页链接到相关的应用笔记 (Application Notes)。
+11. 视觉设计与 SVG 图标
+产品图标： 生成代表 FPGA（芯片引脚图）、SoC（芯片+处理器核心示意）、Accelerator Card（PCIe卡形状）的 SVG 图标。
+背景图： 抽象科技感背景，使用“逻辑门电路”、“晶圆纹理”、“数据流线条”等元素，符合 Xilinx 高性能计算的气质。
+Logo： 基于“Xilinx Distributor”或“Li Tong”设计的简洁 SVG Logo。
+12. UI/UX 设计规范
+风格： 现代极简，科技感强。
+配色： 主色调使用 AMD/Xilinx 品牌黑 (#000000) 或 深空灰 搭配 科技红/橙 (#EF4044 - AMD品牌色) 作为强调色（CTA按钮），辅以 电路蓝 表示连接。
+布局： 12列网格，Card 组件，Hero Banner 全宽。
+交互： 按钮悬停变色，卡片上浮。
+移动优先： 完美适配手机端。
+13. 网站结构 (Site Architecture)
+Home
+Products
+FPGA (Spartan, Artix, Kintex, Virtex)
+SoC (Zynq-7000, Zynq UltraScale+)
+ACAP (Versal)
+Accelerator Cards (Alveo)
+Solutions (Automotive, Data Center, 5G, Industrial, Pro AV)
+Technical Support (Configuration Guides, Power Estimation, Debugging)
+News (Supply Chain, Product PCN, Company News)
+About Us
+Contact Us

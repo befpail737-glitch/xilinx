@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5G O-RAN Radio Unit Solution - Xilinx RFSoC & FPGA | Xilinx Distributor</title>
+    <meta name="description" content="Xilinx 5G O-RAN Radio Unit solutions using RFSoC and FPGA technology. Complete reference designs, hardware, and software for next-generation wireless infrastructure.">
+    <meta name="keywords" content="5g ran solution, oran radio unit, xilinx rfsoc, 5g infrastructure, massive mimo, beamforming">
+    <link rel="canonical" href="https://xilinx.elec-distributor.com/solutions/5g-o-ran-radio-unit/">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://xilinx.elec-distributor.com/"
+      },{
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Solutions",
+        "item": "https://xilinx.elec-distributor.com/solutions/"
+      },{
+        "@type": "ListItem",
+        "position": 3,
+        "name": "5G O-RAN Radio Unit",
+        "item": "https://xilinx.elec-distributor.com/solutions/5g-o-ran-radio-unit/"
+      }]
+    }
+    </script>
+    
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an O-RAN Radio Unit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An O-RAN Radio Unit (O-RU) is a key component in the Open RAN architecture that handles the radio frequency transmission and reception of signals. It connects to the O-DU (Distributed Unit) via the standardized fronthaul interface."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Xilinx solutions benefit 5G O-RAN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Xilinx solutions provide the optimal combination of performance, power efficiency, and integration needed for 5G O-RAN. Our RFSoCs integrate RF data converters and FPGA fabric in a single device, reducing the bill of materials and power consumption."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="/" title="Xilinx Distributor - Li Tong (力通)">
+                        <img src="/images/logos/logo.png" alt="Li Tong (力通) Logo" width="180" height="50">
+                    </a>
+                </div>
+                
+                <nav class="main-navigation" aria-label="Main navigation">
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="/" title="Home">Home</a></li>
+                        <li class="nav-item"><a href="/products/" title="Products">Products</a></li>
+                        <li class="nav-item active"><a href="/solutions/" title="Solutions">Solutions</a></li>
+                        <li class="nav-item"><a href="/technical-support/" title="Technical Support">Technical Support</a></li>
+                        <li class="nav-item"><a href="/news/" title="News">News</a></li>
+                        <li class="nav-item"><a href="/about-us/" title="About Us">About Us</a></li>
+                        <li class="nav-item"><a href="/contact-us/" title="Contact Us">Contact Us</a></li>
+                    </ul>
+                    <div class="hamburger-menu" aria-label="Toggle navigation menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="container">
+        <div class="breadcrumbs">
+            <a href="/">Home</a> <span>/</span> <a href="/solutions/">Solutions</a> <span>/</span> <span>5G O-RAN Radio Unit</span>
+        </div>
+    </div>
+
+    <!-- Page Title -->
+    <section class="section page-title">
+        <div class="container">
+            <h1>5G O-RAN Radio Unit Solution</h1>
+            <p class="subtitle">Open RAN compliant radio units using Xilinx RFSoC and FPGA technology</p>
+        </div>
+    </section>
+
+    <!-- Solution Overview -->
+    <section class="section solution-overview">
+        <div class="container">
+            <div class="overview-content">
+                <p>Our 5G O-RAN Radio Unit solution leverages Xilinx RFSoC technology to deliver high-performance, power-efficient radio units for next-generation wireless infrastructure. These solutions address the demanding requirements of massive MIMO and beamforming applications in 5G networks.</p>
+                
+                <div class="features-grid">
+                    <div class="feature">
+                        <h3>High Performance</h3>
+                        <p>Up to 64T64R massive MIMO for enhanced capacity and coverage</p>
+                    </div>
+                    
+                    <div class="feature">
+                        <h3>Power Efficient</h3>
+                        <p>RFSoC integration reduces power consumption by up to 40%</p>
+                    </div>
+                    
+                    <div class="feature">
+                        <h3>O-RAN Compliant</h3>
+                        <p>Standards-compliant implementation with fronthaul interfaces</p>
+                    </div>
+                    
+                    <div class="feature">
+                        <h3>Flexible Deployment</h3>
+                        <p>Support for various form factors and power classes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Architecture -->
+    <section class="section architecture-section">
+        <div class="container">
+            <h2 class="section-title">Technical Architecture</h2>
+            <div class="architecture-content">
+                <p>Our O-RAN Radio Unit solution utilizes Xilinx Zynq UltraScale+ RFSoC devices that integrate RF data converters, digital signal processing blocks, and FPGA fabric in a single device. This integration reduces system complexity, component count, and power consumption while delivering the performance required for 5G applications.</p>
+                
+                <div class="architecture-diagram">
+                    <h3>Reference Architecture</h3>
+                    <!-- This would be an actual image in a deployed solution -->
+                    <div class="architecture-placeholder">
+                        <p>RFSoC-Based O-RAN Radio Unit Architecture</p>
+                        <ul>
+                            <li>Zynq UltraScale+ RFSoC</li>
+                            <li>Integrated ADCs/DACs</li>
+                            <li>Digital Pre-Distortion (DPD)</li>
+                            <li>Sub-6 GHz and mmWave Support</li>
+                            <li>CPRI and eCPRI Interfaces</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="arch-features">
+                    <div class="arch-feature">
+                        <h3>Digital Front End (DFE)</h3>
+                        <p>Integrated DPD, CFR, and predistortion for improved efficiency and linearity</p>
+                    </div>
+                    
+                    <div class="arch-feature">
+                        <h3>Beamforming Engine</h3>
+                        <p>Hardware-accelerated beamforming with real-time phase and gain control</p>
+                    </div>
+                    
+                    <div class="arch-feature">
+                        <h3>Massive MIMO Support</h3>
+                        <p>Scalable architecture supporting up to 64T64R configurations</p>
+                    </div>
+                    
+                    <div class="arch-feature">
+                        <h3>Multi-Standard Support</h3>
+                        <p>Configurable for 5G, 4G, and private wireless standards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features -->
+    <section class="section key-features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>RFSoC Integration</h3>
+                    <p>Zynq UltraScale+ RFSoC devices integrate RF data converters directly with FPGA fabric, reducing component count, board space, and power consumption compared to discrete solutions.</p>
+                    <ul>
+                        <li>Direct RF sampling ADCs (4.9 GSPS max)</li>
+                        <li>UltraScale+ FPGA fabric</li>
+                        <li>Digital signal processing blocks</li>
+                        <li>ARM processing system</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Massive MIMO</h3>
+                    <p>Scalable architecture supporting configurations from 1T1R to 64T64R, enabling massive MIMO for enhanced capacity and coverage.</p>
+                    <ul>
+                        <li>Up to 64 antenna elements</li>
+                        <li>Real-time beamforming</li>
+                        <li>Advanced precoding algorithms</li>
+                        <li>Interference management</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>O-RAN Compliance</h3>
+                    <p>Standards-compliant implementation based on O-RAN specifications for interoperability and open interfaces.</p>
+                    <ul>
+                        <li>Fronthaul interface (E7-05)</li>
+                        <li>BBU/DU interconnection</li>
+                        <li>Configuration and monitoring</li>
+                        <li>Multi-vendor support</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Advanced DFE</h3>
+                    <p>Digital Front-End processing for improved power efficiency and signal quality.</p>
+                    <ul>
+                        <li>Digital Pre-Distortion (DPD)</li>
+                        <li>Peak-to-Average Ratio Reduction (CFR)</li>
+                        <li>Crest Factor Reduction</li>
+                        <li>Customizable algorithms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications -->
+    <section class="section applications-section">
+        <div class="container">
+            <h2 class="section-title">Application Areas</h2>
+            <div class="grid-3-col">
+                <div class="application-card">
+                    <div class="app-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="40" height="40" rx="4" fill="#EF4044" fill-opacity="0.1" stroke="#EF4044" stroke-width="2" />
+                            <path d="M16 24H32M24 16V32" stroke="#EF4044" stroke-width="2" stroke-linecap="round" />
+                            <circle cx="24" cy="24" r="8" stroke="#EF4044" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Sub-6 GHz 5G RUs</h3>
+                    <p>Macro and mid-tier radio units for wide area coverage</p>
+                </div>
+                
+                <div class="application-card">
+                    <div class="app-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="40" height="40" rx="4" fill="#EF4044" fill-opacity="0.1" stroke="#EF4044" stroke-width="2" />
+                            <path d="M16 16H32V32H16V16Z" stroke="#EF4044" stroke-width="2" />
+                            <path d="M32 20L36 16M32 28L36 32M16 28L12 32M16 20L12 16" stroke="#EF4044" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>mmWave 5G RUs</h3>
+                    <p>Small cell radio units for ultra-high capacity areas</p>
+                </div>
+                
+                <div class="application-card">
+                    <div class="app-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="40" height="40" rx="4" fill="#EF4044" fill-opacity="0.1" stroke="#EF4044" stroke-width="2" />
+                            <circle cx="24" cy="24" r="8" stroke="#EF4044" stroke-width="2" />
+                            <path d="M32 32L40 40M16 32L8 40" stroke="#EF4044" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Private Wireless</h3>
+                    <p>Enterprise and industrial 5G networks</p>
+                </div>
+                
+                <div class="application-card">
+                    <div class="app-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="40" height="40" rx="4" fill="#EF4044" fill-opacity="0.1" stroke="#EF4044" stroke-width="2" />
+                            <path d="M16 32H32V36H16V32Z" stroke="#EF4044" stroke-width="2" />
+                            <circle cx="16" cy="32" r="4" stroke="#EF4044" stroke-width="2" />
+                            <circle cx="32" cy="32" r="4" stroke="#EF4044" stroke-width="2" />
+                            <path d="M20 24H28" stroke="#EF4044" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>BTS/Node B</h3>
+                    <p>4G/LTE base station implementations</p>
+                </div>
+                
+                <div class="application-card">
+                    <div class="app-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="40" height="40" rx="4" fill="#EF4044" fill-opacity="0.1" stroke="#EF4044" stroke-width="2" />
+                            <path d="M16 24L32 16V32L16 24Z" stroke="#EF4044" stroke-width="2" fill="#EF4044" fill-opacity="0.2" />
+                        </svg>
+                    </div>
+                    <h3>C-RAN</h3>
+                    <p>Centralized RAN implementations</p>
+                </div>
+                
+                <div class="application-card">
+                    <div class="app-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="4" width="40" height="40" rx="4" fill="#EF4044" fill-opacity="0.1" stroke="#EF4044" stroke-width="2" />
+                            <path d="M16 16H32V32H16V16Z" stroke="#EF4044" stroke-width="2" />
+                            <path d="M24 16V32" stroke="#EF4044" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Test Equipment</h3>
+                    <p>R&D and production test solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="section benefits-section">
+        <div class="container">
+            <h2 class="section-title">Key Benefits</h2>
+            <div class="benefits-content">
+                <div class="benefit">
+                    <h3>Reduced Power Consumption</h3>
+                    <p>RFSoC integration reduces power consumption by up to 40% compared to discrete implementations. Advanced power management features enable dynamic power scaling based on traffic load.</p>
+                </div>
+                
+                <div class="benefit">
+                    <h3>Lower Bill of Materials</h3>
+                    <p>High integration reduces component count by up to 50%, leading to reduced procurement costs, improved reliability, and simplified system design.</p>
+                </div>
+                
+                <div class="benefit">
+                    <h3>Hardware Acceleration</h3>
+                    <p>Specialized hardware blocks for DPD, beamforming, and signal processing deliver superior performance while freeing up FPGA fabric for application-specific functions.</p>
+                </div>
+                
+                <div class="benefit">
+                    <h3>Future-Proof Flexibility</h3>
+                    <p>FPGA fabric enables field-upgradable radio units that can adapt to new standards, features, or algorithms without hardware replacement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Options -->
+    <section class="section implementation-section">
+        <div class="container">
+            <h2 class="section-title">Implementation Options</h2>
+            <div class="implementation-content">
+                <div class="implementation-options">
+                    <div class="option">
+                        <h3>Reference Design</h3>
+                        <p>Complete, tested implementation that can be used as a starting point for your design. Includes hardware reference design, software stack, and test procedures.</p>
+                        <ul>
+                            <li>Hardware reference design</li>
+                            <li>Software drivers and firmware</li>
+                            <li>Test and validation procedures</li>
+                            <li>Documentation and design guides</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="option">
+                        <h3>Development Kit</h3>
+                        <p>Hardware platform for evaluation and development of your O-RAN radio unit. Includes carrier cards for various frequency bands and antenna configurations.</p>
+                        <ul>
+                            <li>RFSoC development platform</li>
+                            <li>Carrier cards for different frequencies</li>
+                            <li>Design tools and IP cores</li>
+                            <li>Trial software licenses</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="option">
+                        <h3>Custom Design Service</h3>
+                        <p>Full design service to create a radio unit tailored to your specific requirements, including form factor, power consumption, and performance.</p>
+                        <ul>
+                            <li>Requirements analysis</li>
+                            <li>Custom hardware design</li>
+                            <li>Software development</li>
+                            <li>Verification and validation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOM Components -->
+    <section class="section bom-section">
+        <div class="container">
+            <h2 class="section-title">Key Components</h2>
+            <div class="bom-content">
+                <p>Our O-RAN Radio Unit solution is built around Xilinx's advanced FPGA and RFSoC technology. Below are the key components that make up our solution:</p>
+                
+                <div class="bom-grid">
+                    <div class="bom-item">
+                        <h3>Zynq UltraScale+ RFSoC</h3>
+                        <p>Integrated RF data converters with FPGA fabric</p>
+                    </div>
+                    
+                    <div class="bom-item">
+                        <h3>RF Front End</h3>
+                        <p>Power amplifiers, low-noise amplifiers, and filters</p>
+                    </div>
+                    
+                    <div class="bom-item">
+                        <h3>RF Switching</h3>
+                        <p>Antenna switching and T/R switching</p>
+                    </div>
+                    
+                    <div class="bom-item">
+                        <h3>Memory</h3>
+                        <p>DDR4, QDR, and RLDRAM for signal processing</p>
+                    </div>
+                    
+                    <div class="bom-item">
+                        <h3>Connectors</h3>
+                        <p>RF, power, and control interfaces</p>
+                    </div>
+                    
+                    <div class="bom-item">
+                        <h3>Power Management</h3>
+                        <p>Efficient power conversion and regulation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="section resources-section">
+        <div class="container">
+            <h2 class="section-title">Technical Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>Reference Design</h3>
+                    <p>Complete O-RAN Radio Unit implementation</p>
+                    <a href="/docs/5g-oran-reference-design/" class="btn btn-secondary" title="Download Reference Design">Download</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Technical Note</h3>
+                    <p>Implementation guide and best practices</p>
+                    <a href="/docs/5g-ran-implementation-note/" class="btn btn-secondary" title="Read Technical Note">Read</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Development Kit</h3>
+                    <p>Hardware platform for evaluation</p>
+                    <a href="/solutions/5g-dev-kits/" class="btn btn-secondary" title="View Development Kits">View</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Application Brief</h3>
+                    <p>Differentiated advantages of Xilinx solution</p>
+                    <a href="/docs/5g-ran-app-brief/" class="btn btn-secondary" title="Download Application Brief">Download</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-content">
+                <div class="faq-item">
+                    <h3>What is the difference between O-RU and traditional radio units?</h3>
+                    <p>Open RAN Radio Units (O-RUs) are designed to work with standardized interfaces (like those defined by O-RAN Alliance) that enable interoperability between different vendors' equipment. Traditional radio units often use proprietary interfaces that lock customers into single-vendor solutions.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How does Xilinx RFSoC technology benefit 5G O-RAN implementations?</h3>
+                    <p>Xilinx RFSoC devices integrate RF data converters directly with FPGA fabric, reducing board space, component count, and power consumption. This integration is particularly beneficial for 5G applications that require massive MIMO with many RF channels.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can the solution support both sub-6 GHz and mmWave frequencies?</h3>
+                    <p>Our reference design can be adapted for various frequency bands, including sub-6 GHz and mmWave. However, the specific implementation will depend on the RF front end selected for your particular application.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What O-RAN specifications does this solution support?</h3>
+                    <p>Our solution supports key O-RAN specifications, including E7-05 for the fronthaul interface. It can be configured to meet various O-RAN functional splits and interface specifications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Implement 5G O-RAN?</h2>
+                <p>Get access to our complete O-RAN Radio Unit solution with technical support</p>
+                <div class="cta-buttons">
+                    <a href="/contact-us/" class="btn btn-primary" title="Request Solution Information">Request Solution Information</a>
+                    <a href="/technical-support/" class="btn btn-secondary" title="Get Technical Support">Get Technical Support</a>
+                    <a href="/solutions/5g-dev-kits/" class="btn btn-secondary" title="Request Development Kit">Request Development Kit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="/products/fpga/spartan-series/" title="Spartan Series FPGAs">Spartan Series</a></li>
+                        <li><a href="/products/fpga/artix-series/" title="Artix Series FPGAs">Artix Series</a></li>
+                        <li><a href="/products/fpga/kintex-series/" title="Kintex Series FPGAs">Kintex Series</a></li>
+                        <li><a href="/products/fpga/virtex-series/" title="Virtex Series FPGAs">Virtex Series</a></li>
+                        <li><a href="/products/soc/" title="Zynq SoC Products">Zynq SoCs</a></li>
+                        <li><a href="/products/acap/versal/" title="Versal ACAP Products">Versal ACAPs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Solutions</h3>
+                    <ul>
+                        <li><a href="/solutions/5g-o-ran-radio-unit/" title="5G Communications Solutions">5G Communications</a></li>
+                        <li><a href="/solutions/data-center-acceleration/" title="Data Center Solutions">Data Center</a></li>
+                        <li><a href="/solutions/industrial-motor-control/" title="Industrial Solutions">Industrial</a></li>
+                        <li><a href="/solutions/automotive-adas/" title="Automotive Solutions">Automotive</a></li>
+                        <li><a href="/solutions/medical-imaging/" title="Medical Solutions">Medical</a></li>
+                        <li><a href="/solutions/aerospace/" title="Aerospace Solutions">Aerospace</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="/technical-support/fpga-design/" title="FPGA Design Support">FPGA Design</a></li>
+                        <li><a href="/technical-support/embedded-software/" title="Embedded Software Support">Embedded Software</a></li>
+                        <li><a href="/technical-support/high-speed-serial/" title="High-Speed Serial Support">High-Speed Serial</a></li>
+                        <li><a href="/technical-support/ai-ml/" title="AI/ML Support">AI/ML Solutions</a></li>
+                        <li><a href="/docs/" title="Technical Documentation">Documentation</a></li>
+                        <li><a href="/contact-us/" title="Request Technical Support">Request Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: sales@elec-distributor.com</li>
+                        <li>Phone: +86 15013702378 (WhatsApp)</li>
+                        <li>WeChat: +86 18612518271</li>
+                        <li>Address: [Company Address]</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Li Tong (力通) - Authorized AMD Xilinx Distributor. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" title="Follow us on LinkedIn">LinkedIn</a>
+                    <a href="#" title="Follow us on Twitter">Twitter</a>
+                    <a href="#" title="Find us on Facebook">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

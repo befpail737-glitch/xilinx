@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#f5f5f5"/>
+  <rect x="50" y="50" width="300" height="100" fill="#EF4044" fill-opacity="0.2" stroke="#EF4044" stroke-width="2" />
+  <text x="200" y="100" dominant-baseline="middle" text-anchor="middle" fill="#EF4044" font-family="Arial, sans-serif" font-size="16">FPGA Product Image</text>
+  <text x="200" y="130" dominant-baseline="middle" text-anchor="middle" fill="#666666" font-family="Arial, sans-serif" font-size="12">Placeholder for FPGA product photo</text>
+</svg>
